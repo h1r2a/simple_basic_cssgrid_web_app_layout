@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 225px 1fr;
+  grid-template-rows: 60px 1fr;
+}
+
+header,aside,main{
+    display: flex;
+    text-align: center;
+    font-family: sans-serif;
+    font-size: medium;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+  background: #064E3B;
+  grid-row: 1 / 2;
+  grid-column: 2 / -1;
+}
+
+aside {
+  background: #0F172A  ;
+
+  grid-column: 1 / 2;
+  grid-row: 1 / -1;
+}
+
+main {
+  grid-column: 2 / -1;
+  grid-row: 2 / -1;
+  background: #F9FAFB ;
+}
+
+footer {
+  background: #E5E7EB ;
+  text-align: center;
+  padding: 15px 20px;
+  font-size: 0.9rem; 
+  color: #555;
+  border-top: 1px solid #ddd;
+}
